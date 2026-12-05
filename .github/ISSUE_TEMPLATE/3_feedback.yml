@@ -1,0 +1,10 @@
+name: "💬 Opinião ou dúvida / Feedback or question"
+description: "Comentário, crítica, elogio ou pergunta / Comment, criticism, praise or question"
+labels: ["question"]
+body:
+  - type: textarea
+    id: text
+    attributes:
+      label: "Mensagem / Message"
+    validations:
+      required: true

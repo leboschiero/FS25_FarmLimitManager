@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="113"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://validation.gdn.giants-software.com/xml/fs25/modDesc.xsd">
+    <author>Boschiero</author>
+    <version>1.0.0.0</version>
+
+    <title>
+        <en>Farm Limit Manager</en>
+        <de>Hoflimit-Verwaltung</de>
+        <fr>Gestionnaire Des Limites De Ferme</fr>
+        <br>Limites Por Fazenda</br>
+    </title>
+
+    <description>
+        <en><![CDATA[Farm Limit Manager gives server administrators configurable per-farm limits for multiplayer sessions.
+
+The administrator can set values from 0 to 10 for:
+- Simultaneous AI workers per farm.
+- Animal husbandries per animal type and farm.
+- Greenhouses per farm.
+- Factories per farm.
+- Active contracts per farm.
+
+The settings are available in a dedicated Game Settings tab and are protected by administrator permissions. Limits are stored with the savegame and synchronized in multiplayer. Existing buildings are never removed when a limit is lowered; only new jobs and purchases are blocked.]]></en>
+
+        <de><![CDATA[Die Hoflimit-Verwaltung ermöglicht Serveradministratoren, Limits pro Hof für Mehrspieler-Sitzungen festzulegen.
+
+Der Administrator kann Werte von 0 bis 10 einstellen für:
+- Gleichzeitig aktive KI-Helfer pro Hof.
+- Tierhaltungen je Tierart und Hof.
+- Gewächshäuser pro Hof.
+- Fabriken pro Hof.
+- Aktive Aufträge pro Hof.
+
+Die Einstellungen befinden sich in einem eigenen Reiter der Spieleinstellungen und sind durch Administratorrechte geschützt. Die Limits werden im Spielstand gespeichert und im Mehrspielermodus synchronisiert. Vorhandene Gebäude werden beim Senken eines Limits nicht entfernt; nur neue Aufträge und Käufe werden blockiert.]]></de>
+
+        <fr><![CDATA[Le gestionnaire des limites de ferme permet aux administrateurs de serveur de définir des limites par ferme pour les parties multijoueur.
+
+L'administrateur peut choisir une valeur de 0 à 10 pour :
+- Les ouvriers IA actifs simultanément par ferme.
+- Les bâtiments d'élevage par type d'animal et par ferme.
+- Les serres par ferme.
+- Les usines par ferme.
+- Les contrats actifs par ferme.
+
+Les réglages sont disponibles dans un onglet dédié des paramètres du jeu et sont protégés par les droits d'administrateur. Les limites sont enregistrées avec la sauvegarde et synchronisées en multijoueur. Les bâtiments existants ne sont jamais supprimés lorsqu'une limite est réduite ; seuls les nouveaux travaux et achats sont bloqués.]]></fr>
+
+        <br><![CDATA[O Limites por Fazenda permite que administradores do servidor configurem limites por fazenda no multiplayer.
+
+O administrador pode escolher valores de 0 a 10 para:
+- Trabalhadores de IA ativos ao mesmo tempo por fazenda.
+- Currais por tipo de animal e por fazenda.
+- Estufas por fazenda.
+- Fábricas por fazenda.
+- Contratos ativos por fazenda.
+
+As opções ficam em uma aba própria das Configurações do Jogo e são protegidas pela permissão de administrador. Os limites são salvos junto ao savegame e sincronizados no multiplayer. Construções que já existem nunca são apagadas quando um limite é reduzido; apenas novos trabalhos e novas compras são bloqueados.]]></br>
+
+    </description>
+
+    <iconFilename>icon_farmLimitManager.dds</iconFilename>
+    <multiplayer supported="true"/>
+
+    <extraSourceFiles>
+        <sourceFile filename="scripts/FarmLimitSettingsEvent.lua"/>
+        <sourceFile filename="scripts/FarmLimitSettingsPage.lua"/>
+        <sourceFile filename="scripts/FarmLimitManager.lua"/>
+    </extraSourceFiles>
+
+    <l10n>
+        <text name="flm_ui_tab">
+            <en>Farm Limits</en><de>Hoflimits</de><fr>Limites de ferme</fr><br>Limites da Fazenda</br>
+        </text>
+        <text name="flm_ui_section">
+            <en>LIMITS PER FARM</en><de>LIMITS PRO HOF</de><fr>LIMITES PAR FERME</fr><br>LIMITES POR FAZENDA</br>
+        </text>
+        <text name="flm_ui_maxAIWorkers">
+            <en>Maximum AI workers</en><de>Maximale KI-Helfer</de><fr>Ouvriers IA maximum</fr><br>Máximo de trabalhadores de IA</br>
+        </text>
+        <text name="flm_ui_maxHusbandries">
+            <en>Maximum husbandries per animal type</en><de>Maximale Tierhaltungen je Tierart</de><fr>Élevages maximum par type d'animal</fr><br>Máximo de currais por tipo de animal</br>
+        </text>
+        <text name="flm_ui_maxGreenhouses">
+            <en>Maximum greenhouses</en><de>Maximale Gewächshäuser</de><fr>Serres maximum</fr><br>Máximo de estufas</br>
+        </text>
+        <text name="flm_ui_maxFactories">
+            <en>Maximum factories</en><de>Maximale Fabriken</de><fr>Usines maximum</fr><br>Máximo de fábricas</br>
+        </text>
+        <text name="flm_ui_maxContracts">
+            <en>Maximum active contracts</en><de>Maximale aktive Aufträge</de><fr>Contrats actifs maximum</fr><br>Máximo de contratos ativos</br>
+        </text>
+        <text name="flm_tip_maxAIWorkers">
+            <en>Maximum number of AI jobs that may run at the same time for each farm.</en><de>Maximale Anzahl gleichzeitig aktiver KI-Aufträge je Hof.</de><fr>Nombre maximal de travaux IA actifs simultanément pour chaque ferme.</fr><br>Quantidade máxima de trabalhos de IA ativos ao mesmo tempo em cada fazenda.</br>
+        </text>
+        <text name="flm_tip_maxHusbandries">
+            <en>The limit is applied separately to each animal type, for example cows, pigs, sheep and chickens.</en><de>Das Limit gilt getrennt für jede Tierart, zum Beispiel Kühe, Schweine, Schafe und Hühner.</de><fr>La limite s'applique séparément à chaque type d'animal, par exemple les vaches, porcs, moutons et poules.</fr><br>O limite é aplicado separadamente para cada tipo de animal, como vacas, porcos, ovelhas e galinhas.</br>
+        </text>
+        <text name="flm_tip_maxGreenhouses">
+            <en>Maximum number of greenhouses owned by each farm.</en><de>Maximale Anzahl Gewächshäuser im Besitz jedes Hofs.</de><fr>Nombre maximal de serres possédées par chaque ferme.</fr><br>Quantidade máxima de estufas pertencentes a cada fazenda.</br>
+        </text>
+        <text name="flm_tip_maxFactories">
+            <en>Maximum number of factory-category production buildings owned by each farm.</en><de>Maximale Anzahl Produktionsgebäude der Kategorie Fabriken je Hof.</de><fr>Nombre maximal de bâtiments de production de la catégorie Usines par ferme.</fr><br>Quantidade máxima de construções de produção da categoria Fábricas por fazenda.</br>
+        </text>
+        <text name="flm_tip_maxContracts">
+            <en>Maximum number of contracts that may be active at the same time for each farm.</en><de>Maximale Anzahl gleichzeitig aktiver Aufträge je Hof.</de><fr>Nombre maximal de contrats actifs simultanément pour chaque ferme.</fr><br>Quantidade máxima de contratos ativos ao mesmo tempo em cada fazenda.</br>
+        </text>
+        <text name="flm_warning_husbandryLimit">
+            <en>This farm has reached the limit of %d husbandries for this animal type.</en><de>Dieser Hof hat das Limit von %d Tierhaltungen für diese Tierart erreicht.</de><fr>Cette ferme a atteint la limite de %d élevages pour ce type d'animal.</fr><br>Esta fazenda atingiu o limite de %d currais para este tipo de animal.</br>
+        </text>
+        <text name="flm_warning_greenhouseLimit">
+            <en>This farm has reached the limit of %d greenhouses.</en><de>Dieser Hof hat das Limit von %d Gewächshäusern erreicht.</de><fr>Cette ferme a atteint la limite de %d serres.</fr><br>Esta fazenda atingiu o limite de %d estufas.</br>
+        </text>
+        <text name="flm_warning_factoryLimit">
+            <en>This farm has reached the limit of %d factories.</en><de>Dieser Hof hat das Limit von %d Fabriken erreicht.</de><fr>Cette ferme a atteint la limite de %d usines.</fr><br>Esta fazenda atingiu o limite de %d fábricas.</br>
+        </text>
+        <text name="flm_warning_aiWorkersZero">
+            <en>AI workers are disabled for this farm because the configured limit is 0.</en><de>KI-Helfer sind für diesen Hof deaktiviert, da das eingestellte Limit 0 beträgt.</de><fr>Les ouvriers IA sont désactivés pour cette ferme, car la limite configurée est de 0.</fr><br>Os trabalhadores de IA estão desativados para esta fazenda porque o limite configurado é 0.</br>
+        </text>
+        <text name="flm_warning_contractLimitZero">
+            <en>This farm cannot accept contracts because its configured limit is 0.</en><de>Dieser Hof kann keine Aufträge annehmen, da das eingestellte Limit 0 beträgt.</de><fr>Cette ferme ne peut pas accepter de contrats, car la limite configurée est de 0.</fr><br>Esta fazenda não pode aceitar contratos porque o limite configurado é 0.</br>
+        </text>
+        <text name="flm_warning_contractLimitOne">
+            <en>This farm has reached its configured limit of 1 active contract.</en><de>Dieser Hof hat das eingestellte Limit von 1 aktiven Auftrag erreicht.</de><fr>Cette ferme a atteint sa limite configurée de 1 contrat actif.</fr><br>Esta fazenda atingiu o limite configurado de 1 contrato ativo.</br>
+        </text>
+        <text name="flm_warning_contractLimitMany">
+            <en>This farm has reached its configured limit of %d active contracts.</en><de>Dieser Hof hat das eingestellte Limit von %d aktiven Aufträgen erreicht.</de><fr>Cette ferme a atteint sa limite configurée de %d contrats actifs.</fr><br>Esta fazenda atingiu o limite configurado de %d contratos ativos.</br>
+        </text>
+    </l10n>
+</modDesc>

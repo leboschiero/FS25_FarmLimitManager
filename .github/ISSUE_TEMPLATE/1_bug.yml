@@ -1,0 +1,54 @@
+name: "🐞 Relatar bug / Bug report"
+description: "Algo não funciona como deveria / Something is not working"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: modversion
+    attributes:
+      label: "Versão do mod / Mod version"
+      placeholder: "1.0.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Plataforma / Platform"
+      options: [PC, Mac, PlayStation 5, Xbox Series]
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: "Modo de jogo / Game mode"
+      options: [Single player, Multiplayer (host), Multiplayer (cliente / client), Servidor dedicado / Dedicated server]
+    validations:
+      required: true
+  - type: input
+    id: map
+    attributes:
+      label: "Mapa / Map"
+  - type: textarea
+    id: what
+    attributes:
+      label: "O que aconteceu? / What happened?"
+      description: "Passo a passo para reproduzir / Steps to reproduce"
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "O que era esperado? / What did you expect?"
+  - type: textarea
+    id: log
+    attributes:
+      label: "log.txt"
+      description: "Documentos\\My Games\\FarmingSimulator2025\\log.txt – arraste o arquivo aqui / drag the file here"
+  - type: textarea
+    id: othermods
+    attributes:
+      label: "Outros mods ativos / Other active mods"
+      description: "Principalmente mods de script / Especially script mods"

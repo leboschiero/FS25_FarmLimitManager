@@ -1,0 +1,16 @@
+name: "💡 Sugestão / Suggestion"
+description: "Ideia de melhoria ou novo recurso / Improvement or feature idea"
+title: "[Sugestão] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Sua ideia / Your idea"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: "Por que seria útil? / Why would it help?"
+      description: "Se for algo da vida real, conte como funciona na fazenda / If it is real-world farming, explain how it works"
